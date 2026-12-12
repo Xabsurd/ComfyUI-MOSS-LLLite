@@ -7,5 +7,5 @@ license = { file = "LICENSE" }
 dependencies = []
 
 [project.urls]
-Repository = "https://github.com/X-absurd/ComfyUI-MOSS-LLLite"
-Issues = "https://github.com/X-absurd/ComfyUI-MOSS-LLLite/issues"
+Repository = "https://github.com/Xabsurd/ComfyUI-MOSS-LLLite"
+Issues = "https://github.com/Xabsurd/ComfyUI-MOSS-LLLite/issues"

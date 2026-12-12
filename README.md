@@ -13,7 +13,7 @@ Anima LLLite, and the V3 node API. No additional Python packages are required.
 From your ComfyUI directory:
 
 ```bash
-git clone https://github.com/X-absurd/ComfyUI-MOSS-LLLite.git custom_nodes/ComfyUI-MOSS-LLLite
+git clone https://github.com/Xabsurd/ComfyUI-MOSS-LLLite.git custom_nodes/ComfyUI-MOSS-LLLite
 ```
 
 Restart ComfyUI. If you previously installed `ComfyUI-Moss-Tile-Control`, remove
