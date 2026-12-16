@@ -171,4 +171,6 @@ The conditioning encoder and LLLite adapters reuse the
 MOSS integration uses ComfyUI's native
 [MOSS-Image implementation](https://github.com/Comfy-Org/ComfyUI/blob/master/comfy/ldm/moss_image/model.py).
 See [NOTICE](NOTICE) for attribution and [LICENSE](LICENSE) for GPL-3.0 terms.
-Model weights have their own applicable licenses.
+The V1, beta2, and beta3 Tile Control weights are available for non-commercial
+academic research only. See the [weight license](https://huggingface.co/Xabsurd/MOSS-Image-Tile-Control/blob/main/LICENSE.md)
+for the terms and training-data disclosure.
