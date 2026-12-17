@@ -5,6 +5,12 @@ and attention input adapters to MOSS. Control strength is adjustable throughout
 sampling. At strength **0**, the apply node returns the original input model
 without encoding the control image or adding patches.
 
+## Model download
+
+[**Download MOSS-LLLite Tile V1 (.safetensors)**](https://huggingface.co/Xabsurd/MOSS-Image-Tile-Control/resolve/main/V1/MOSS-LLLite-Tile-V1.safetensors?download=true) · [**Hugging Face model card, examples, and workflows**](https://huggingface.co/Xabsurd/MOSS-Image-Tile-Control)
+
+Save the V1 weights to `ComfyUI/models/model_patches/`.
+
 ## Installation
 
 Use a recent [ComfyUI](https://github.com/Comfy-Org/ComfyUI) with native MOSS-Image,
@@ -27,8 +33,8 @@ developed through four iterations. Use **Load MOSS-LLLite** and **Apply MOSS-LLL
 weights. V1 refines details while preserving subject features, with good color
 retention in the author's visual tests; exact color matching is not guaranteed.
 
-1. Put a **MOSS-LLLite** `.safetensors` checkpoint in
-   `ComfyUI/models/model_patches/`. Model weights are provided separately.
+1. [Download the V1 checkpoint](#model-download) and put it in
+   `ComfyUI/models/model_patches/`.
 2. Add **Load MOSS-LLLite** and **Apply MOSS-LLLite**, under the
    **MOSS-LLLite** category.
 3. Connect the MOSS `MODEL`, loaded controller, and control `IMAGE` to the apply
